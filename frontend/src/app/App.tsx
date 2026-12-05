@@ -1,12 +1,13 @@
 
 import { RouterProvider } from "react-router-dom";
+import { AuthProvider } from "@/context/AuthContext";
 import { router } from "./router";
-import { Providers } from "./providers";
 
 export default function App() {
   return (
-    <Providers>
+    <AuthProvider>
       <RouterProvider router={router} />
-    </Providers>
+    </AuthProvider>
   );
 }
+
