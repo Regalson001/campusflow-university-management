@@ -1,0 +1,37 @@
+
+import type { HTMLAttributes, ReactNode } from "react";
+
+interface CardProps extends HTMLAttributes<HTMLDivElement> {
+  children: ReactNode;
+  padding?: "none" | "sm" | "md" | "lg";
+  hover?: boolean;
+}
+
+const paddingStyles = {
+  none: "p-0",
+  sm: "p-4",
+  md: "p-5 sm:p-6",
+  lg: "p-6 sm:p-8",
+};
+
+export default function Card({
+  children,
+  padding = "md",
+  hover = false,
+  className = "",
+  ...props
+}: CardProps) {
+  return (
+    <div
+      className={[
+        "rounded-2xl border border-slate-200/80 bg-white shadow-sm",
+        paddingStyles[padding],
+        hover ? "transition duration-200 hover:-translate-y-0.5 hover:shadow-lg" : "",
+        className,
+      ].join(" ")}
+      {...props}
+    >
+      {children}
+    </div>
+  );
+}
