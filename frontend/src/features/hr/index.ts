@@ -1,0 +1,13 @@
+export { default as HRDashboardPage } from "./HRDashboardPage";
+export { default as StaffDirectoryPage } from "./StaffDirectoryPage";
+export { default as StaffProfilePage } from "./StaffProfilePage";
+export { default as DepartmentManagementPage } from "./DepartmentManagementPage";
+export { default as RecruitmentPage } from "./RecruitmentPage";
+export { default as StaffOnboardingPage } from "./StaffOnboardingPage";
+export { default as LeaveManagementPage } from "./LeaveManagementPage";
+export { default as LeaveApprovalsPage } from "./LeaveApprovalsPage";
+export { default as StaffAttendancePage } from "./StaffAttendancePage";
+export { default as PayrollDashboardPage } from "./PayrollDashboardPage";
+export { default as PayslipsPage } from "./PayslipsPage";
+export { default as PerformanceManagementPage } from "./PerformanceManagementPage";
+export { default as HRReportsPage } from "./HRReportsPage";
