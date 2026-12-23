@@ -162,3 +162,21 @@ export const router = createBrowserRouter([
   },
 ]);
 
+import {
+  StudentTransportDashboardPage,
+  TransportRoutesPage,
+  TransportRouteDetailsPage,
+  TransportPassPage,
+  TransportSchedulePage,
+  TransportAnnouncementsPage,
+  DriverDashboardPage,
+  DriverTripsPage,
+  DriverIncidentReportPage,
+  AdminTransportDashboardPage,
+  RouteManagementPage,
+  FleetManagementPage,
+  DriverManagementPage,
+  TripSchedulingPage,
+  TransportPassManagementPage,
+  TransportReportsPage,
+} from "@/features/transport";
