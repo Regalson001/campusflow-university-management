@@ -180,3 +180,20 @@ import {
   TransportPassManagementPage,
   TransportReportsPage,
 } from "@/features/transport";
+import {
+  MaintenanceSchedulePage,
+  TechnicianDirectoryPage,
+  MaintenanceTeamsPage,
+  MaintenanceTeamDetailsPage,
+  ElectricalMaintenancePage,
+  PlumbingMaintenancePage,
+  CleaningManagementPage,
+  EquipmentRegisterPage,
+  EquipmentDetailsPage,
+  MaintenanceInventoryPage,
+  ContractorManagementPage,
+  MaintenanceExpensesPage,
+  FacilityUtilisationPage,
+  FacilityReportsPage,
+  FacilityFaultReportPage,
+} from "@/features/facilities";
