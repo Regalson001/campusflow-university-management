@@ -1,0 +1,341 @@
+import type {
+  Researcher,
+  ResearchProject,
+  ResearchProposal,
+  EthicsApplication,
+  ResearchGrant,
+  Publication,
+  IntellectualProperty,
+  ResearchCollaboration,
+  ResearchLaboratory,
+  ResearchMilestone,
+  FundingOpportunity,
+} from "./research.types";
+
+export const demoResearchers: Researcher[] = [
+  {
+    id: "RES-001",
+    name: "Dr. Miriam Wanjiku",
+    email: "miriam.wanjiku@campusflow.edu",
+    department: "Computer Science",
+    role: "Principal Investigator",
+    specialization: "Artificial Intelligence",
+    publications: 18,
+    projects: 4,
+  },
+  {
+    id: "RES-002",
+    name: "Prof. Daniel Mwangi",
+    email: "daniel.mwangi@campusflow.edu",
+    department: "Engineering",
+    role: "Research Supervisor",
+    specialization: "Renewable Energy",
+    publications: 32,
+    projects: 6,
+  },
+  {
+    id: "RES-003",
+    name: "Dr. Amina Hassan",
+    email: "amina.hassan@campusflow.edu",
+    department: "Agriculture",
+    role: "Research Fellow",
+    specialization: "Climate-Smart Agriculture",
+    publications: 12,
+    projects: 3,
+  },
+  {
+    id: "RES-004",
+    name: "Stephen Nyarangi",
+    email: "stephen.nyarangi@campusflow.edu",
+    department: "Computer Science",
+    role: "Postgraduate Researcher",
+    specialization: "AI Automation",
+    publications: 2,
+    projects: 1,
+  },
+];
+
+export const demoResearchProjects: ResearchProject[] = [
+  {
+    id: "PRJ-001",
+    code: "CF-RES-2026-001",
+    title: "AI-Powered Agricultural Disease Detection",
+    principalInvestigator: "Dr. Miriam Wanjiku",
+    department: "Computer Science",
+    category: "Artificial Intelligence",
+    startDate: "2026-03-01",
+    endDate: "2027-08-30",
+    budget: 4500000,
+    spent: 1850000,
+    progress: 58,
+    status: "active",
+    description:
+      "Development of intelligent tools for identifying crop diseases using computer vision.",
+  },
+  {
+    id: "PRJ-002",
+    code: "CF-RES-2026-002",
+    title: "Solar Microgrid Efficiency Study",
+    principalInvestigator: "Prof. Daniel Mwangi",
+    department: "Engineering",
+    category: "Renewable Energy",
+    startDate: "2026-01-15",
+    endDate: "2027-12-15",
+    budget: 6800000,
+    spent: 2300000,
+    progress: 35,
+    status: "active",
+    description:
+      "Evaluation of distributed solar microgrid performance and energy storage.",
+  },
+  {
+    id: "PRJ-003",
+    code: "CF-RES-2025-014",
+    title: "Climate-Resilient Crop Research",
+    principalInvestigator: "Dr. Amina Hassan",
+    department: "Agriculture",
+    category: "Agricultural Science",
+    startDate: "2025-02-01",
+    endDate: "2026-11-30",
+    budget: 3200000,
+    spent: 3100000,
+    progress: 100,
+    status: "completed",
+    description:
+      "Study of crop resilience under changing climatic conditions.",
+  },
+];
+
+export const demoProposals: ResearchProposal[] = [
+  {
+    id: "PROP-001",
+    title: "Machine Learning for Early Disease Detection",
+    investigator: "Dr. Miriam Wanjiku",
+    department: "Computer Science",
+    fundingAgency: "National Research Fund",
+    requestedAmount: 5200000,
+    submittedDate: "2026-12-10",
+    deadline: "2027-02-15",
+    status: "under_review",
+  },
+  {
+    id: "PROP-002",
+    title: "Smart Water Management for Smallholder Farms",
+    investigator: "Dr. Amina Hassan",
+    department: "Agriculture",
+    fundingAgency: "African Research Initiative",
+    requestedAmount: 2800000,
+    submittedDate: "2026-12-18",
+    deadline: "2027-02-20",
+    status: "submitted",
+  },
+  {
+    id: "PROP-003",
+    title: "Low-Cost Renewable Energy Storage",
+    investigator: "Prof. Daniel Mwangi",
+    department: "Engineering",
+    fundingAgency: "University Innovation Fund",
+    requestedAmount: 3600000,
+    submittedDate: "2026-11-20",
+    deadline: "2027-01-31",
+    status: "approved",
+  },
+];
+
+export const demoEthicsApplications: EthicsApplication[] = [
+  {
+    id: "ETH-001",
+    referenceNumber: "CF-ERC-2026-001",
+    projectTitle: "AI-Powered Agricultural Disease Detection",
+    researcher: "Dr. Miriam Wanjiku",
+    committee: "Institutional Research Ethics Committee",
+    riskLevel: "medium",
+    submittedDate: "2026-12-05",
+    status: "under_review",
+  },
+  {
+    id: "ETH-002",
+    referenceNumber: "CF-ERC-2026-002",
+    projectTitle: "Student Digital Learning Experience Study",
+    researcher: "Stephen Nyarangi",
+    committee: "Social Sciences Ethics Committee",
+    riskLevel: "low",
+    submittedDate: "2026-12-15",
+    status: "approved",
+  },
+  {
+    id: "ETH-003",
+    referenceNumber: "CF-ERC-2026-003",
+    projectTitle: "Community Health Data Research",
+    researcher: "Dr. Amina Hassan",
+    committee: "Health Research Ethics Committee",
+    riskLevel: "high",
+    submittedDate: "2026-12-20",
+    status: "pending",
+  },
+];
+
+export const demoGrants: ResearchGrant[] = [
+  {
+    id: "GRANT-001",
+    title: "Agricultural AI Innovation Grant",
+    funder: "National Research Fund",
+    principalInvestigator: "Dr. Miriam Wanjiku",
+    awardAmount: 4500000,
+    releasedAmount: 3000000,
+    spentAmount: 1850000,
+    startDate: "2026-03-01",
+    endDate: "2027-08-30",
+    status: "active",
+  },
+  {
+    id: "GRANT-002",
+    title: "Renewable Energy Research Award",
+    funder: "University Innovation Fund",
+    principalInvestigator: "Prof. Daniel Mwangi",
+    awardAmount: 6800000,
+    releasedAmount: 4000000,
+    spentAmount: 2300000,
+    startDate: "2026-01-15",
+    endDate: "2027-12-15",
+    status: "active",
+  },
+];
+
+export const demoPublications: Publication[] = [
+  {
+    id: "PUB-001",
+    title: "Machine Learning Applications in Sustainable Agriculture",
+    authors: ["Dr. Miriam Wanjiku", "Stephen Nyarangi"],
+    journal: "Journal of Applied Computing",
+    year: 2026,
+    doi: "10.0000/campusflow.001",
+    type: "Journal Article",
+    status: "approved",
+  },
+  {
+    id: "PUB-002",
+    title: "Renewable Energy Storage in Emerging Economies",
+    authors: ["Prof. Daniel Mwangi"],
+    journal: "Energy Research Review",
+    year: 2025,
+    doi: "10.0000/campusflow.002",
+    type: "Research Article",
+    status: "approved",
+  },
+];
+
+export const demoIntellectualProperty: IntellectualProperty[] = [
+  {
+    id: "IP-001",
+    title: "Automated Crop Disease Classification Model",
+    inventor: "Dr. Miriam Wanjiku",
+    category: "Software",
+    filingDate: "2026-10-14",
+    reference: "CF-IP-2026-001",
+    status: "under_review",
+  },
+  {
+    id: "IP-002",
+    title: "Modular Solar Monitoring Controller",
+    inventor: "Prof. Daniel Mwangi",
+    category: "Patent",
+    filingDate: "2026-09-20",
+    reference: "CF-IP-2026-002",
+    status: "approved",
+  },
+];
+
+export const demoCollaborations: ResearchCollaboration[] = [
+  {
+    id: "COL-001",
+    institution: "University of Nairobi",
+    project: "AI-Powered Agricultural Disease Detection",
+    country: "Kenya",
+    leadResearcher: "Dr. Miriam Wanjiku",
+    status: "active",
+  },
+  {
+    id: "COL-002",
+    institution: "University of Cape Town",
+    project: "Solar Microgrid Efficiency Study",
+    country: "South Africa",
+    leadResearcher: "Prof. Daniel Mwangi",
+    status: "pending",
+  },
+];
+
+export const demoLaboratories: ResearchLaboratory[] = [
+  {
+    id: "LAB-001",
+    name: "Artificial Intelligence Research Lab",
+    location: "Science Block, Room 204",
+    manager: "Dr. Miriam Wanjiku",
+    equipmentCount: 24,
+    activeProjects: 3,
+    status: "in_use",
+  },
+  {
+    id: "LAB-002",
+    name: "Renewable Energy Laboratory",
+    location: "Engineering Complex, Ground Floor",
+    manager: "Prof. Daniel Mwangi",
+    equipmentCount: 18,
+    activeProjects: 2,
+    status: "available",
+  },
+  {
+    id: "LAB-003",
+    name: "Agricultural Research Laboratory",
+    location: "Agriculture Block, Room 108",
+    manager: "Dr. Amina Hassan",
+    equipmentCount: 15,
+    activeProjects: 1,
+    status: "maintenance",
+  },
+];
+
+export const demoMilestones: ResearchMilestone[] = [
+  {
+    id: "MS-001",
+    projectId: "PRJ-001",
+    title: "Dataset preparation",
+    dueDate: "2027-01-20",
+    completed: true,
+  },
+  {
+    id: "MS-002",
+    projectId: "PRJ-001",
+    title: "Model validation",
+    dueDate: "2027-03-15",
+    completed: false,
+  },
+  {
+    id: "MS-003",
+    projectId: "PRJ-002",
+    title: "Prototype installation",
+    dueDate: "2027-02-10",
+    completed: false,
+  },
+];
+
+export const demoFundingOpportunities: FundingOpportunity[] = [
+  {
+    id: "FUND-001",
+    title: "Early Career Researcher Award",
+    funder: "National Research Fund",
+    amount: 5000000,
+    deadline: "2027-03-30",
+    category: "Early Career Research",
+    eligibility: "Eligible academic and postgraduate research teams.",
+  },
+  {
+    id: "FUND-002",
+    title: "African Innovation Challenge",
+    funder: "African Research Initiative",
+    amount: 8500000,
+    deadline: "2027-04-15",
+    category: "Innovation",
+    eligibility: "Multi-institutional African research collaborations.",
+  },
+];
